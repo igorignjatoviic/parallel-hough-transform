@@ -1,0 +1,13 @@
+.vs/
+x64/
+
+**/Debug/
+**/Release/
+
+Project/resources
+
+*.obj
+*.pdb
+*.exe
+*.ilk
+*.log
